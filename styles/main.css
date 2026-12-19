@@ -1,0 +1,9 @@
+/* shellrc (notbrianb1): Personal setup and utility scripts. */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
